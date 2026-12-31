@@ -1,0 +1,238 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1756A5"><title>Student Onboarding | MGM</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/onboarding.css">
+
+</head><body><main class="onboarding-container"><section class="onboarding-card">
+
+    <div class="onboarding-header">
+        <div class="small-brand">MGM <span>LEARNING HUB</span></div>
+        <div class="step-counter" id="stepCounter">STEP 1 OF 5</div>
+    </div>
+
+    <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div id="onboardingContent">
+
+        <!-- STEP 1 -->
+        <div class="step active">
+
+            <div class="step-icon">01</div>
+
+            <h1>Academic Programme</h1>
+
+            <p class="subtitle">
+                What are you preparing for?
+            </p>
+
+            <p class="description">
+                Select the programme that best describes your academic goals.
+            </p>
+
+            <div class="option-list">
+
+                <label class="option-card">
+                    <input type="radio" name="programme" value="JAMB / UTME">
+                    <span class="option-number">01</span>
+                    <span class="option-info">
+                        <strong>JAMB / UTME</strong>
+                        <small>Prepare for university admission.</small>
+                    </span>
+                </label>
+
+                <label class="option-card">
+                    <input type="radio" name="programme" value="Post-UTME">
+                    <span class="option-number">02</span>
+                    <span class="option-info">
+                        <strong>Post-UTME</strong>
+                        <small>Prepare for university screening.</small>
+                    </span>
+                </label>
+
+                <label class="option-card">
+                    <input type="radio" name="programme" value="After-school Academic Support">
+                    <span class="option-number">03</span>
+                    <span class="option-info">
+                        <strong>After-school Academic Support</strong>
+                        <small>Improve your academic performance.</small>
+                    </span>
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step">
+
+            <div class="step-icon">02</div>
+
+            <h1>Personal Information</h1>
+
+            <p class="subtitle">Let's get to know you.</p>
+
+            <p class="description">
+                What is your full name?
+            </p>
+
+            <label class="field-label" for="fullName">
+                FULL NAME
+            </label>
+
+            <input
+                type="text"
+                id="fullName"
+                class="form-input"
+                placeholder="Enter your full name"
+                autocomplete="name"
+            >
+
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step">
+
+            <div class="step-icon">03</div>
+
+            <h1>Your Academic Target</h1>
+
+            <p class="subtitle">
+                Dream big. Work towards excellence.
+            </p>
+
+            <p class="description">
+                What JAMB score are you targeting?
+            </p>
+
+            <label class="field-label" for="targetScore">
+                TARGET SCORE
+            </label>
+
+            <select id="targetScore" class="form-input">
+
+                <option value="">Select your target score</option>
+                <option>180 - 199</option>
+                <option>200 - 219</option>
+                <option>220 - 239</option>
+                <option>240 - 259</option>
+                <option>260 - 279</option>
+                <option>280 - 299</option>
+                <option>300 - 319</option>
+                <option>320 - 339</option>
+                <option>340 - 359</option>
+                <option>360 - 400</option>
+
+            </select>
+
+            <p class="helper-text">
+                You can skip this question if you are not preparing for JAMB.
+            </p>
+
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="step">
+
+            <div class="step-icon">04</div>
+
+            <h1>Preferred University</h1>
+
+            <p class="subtitle">
+                Where do you dream of studying?
+            </p>
+
+            <p class="description">
+                Search and select your preferred institution.
+            </p>
+
+            <label class="field-label" for="university">
+                SEARCH UNIVERSITY
+            </label>
+
+            <input
+                type="text"
+                id="university"
+                class="form-input"
+                placeholder="Start typing university name..."
+                autocomplete="off"
+            >
+
+            <div id="universitySuggestions" class="suggestions"></div>
+
+            <p class="helper-text">
+                Can't find your university? You can enter its name manually.
+            </p>
+
+        </div>
+
+        <!-- STEP 5 -->
+        <div class="step">
+
+            <div class="step-icon">05</div>
+
+            <h1>Your Dream Course</h1>
+
+            <p class="subtitle">
+                What would you love to study?
+            </p>
+
+            <p class="description">
+                Enter your intended university course.
+            </p>
+
+            <label class="field-label" for="course">
+                COURSE OF STUDY
+            </label>
+
+            <input
+    type="text"
+    id="course"
+    class="form-input"
+    placeholder="Start typing your preferred course..."
+    autocomplete="off"
+>
+
+<div id="courseSuggestions" class="suggestions"></div>
+
+            <div class="course-note">
+                <strong>YOUR FUTURE STARTS HERE</strong>
+                <p>
+                    Your academic journey at MGM begins with a clear goal.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="navigation-buttons">
+
+        <button id="backBtn" class="back-btn" type="button">
+            BACK
+        </button>
+
+        <button id="nextBtn" class="next-btn" type="button">
+            NEXT STEP →
+        </button>
+
+    </div>
+
+    <div class="footer-note">
+        MASSIVE GREAT MINDS TUTORIAL
+        <span>Preparing students for examinations and life.</span>
+    </div>
+
+</section>
+
+</main>
+
+<script src="js/universities.js"></script>
+<script src="js/onboarding.js"></script>
+</body>
+</html>
