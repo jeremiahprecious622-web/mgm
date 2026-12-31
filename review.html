@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Review Your Details | MGM</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/review.css">
+</head>
+
+<body>
+
+    <main class="review-container">
+
+        <section class="review-card">
+
+            <div class="review-top">
+                <span class="brand-small">MGM</span>
+                <span class="step-label">FINAL STEP BEFORE REGISTRATION</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-complete"></div>
+            </div>
+
+            <div class="review-heading">
+                <span class="heading-icon">✓</span>
+
+                <h1>Review Your Details</h1>
+
+                <p>
+                    Please carefully check the information below
+                    before proceeding to your official registration.
+                </p>
+            </div>
+
+            <div class="details-section">
+
+                <h2>YOUR ACADEMIC INFORMATION</h2>
+
+                <div class="detail-row">
+                    <span>Academic Programme</span>
+                    <strong id="programme">Not provided</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Full Name</span>
+                    <strong id="fullName">Not provided</strong>
+                </div>
+
+                <div class="detail-row" id="scoreRow">
+                    <span>JAMB Target Score</span>
+                    <strong id="targetScore">Not provided</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Preferred University</span>
+                    <strong id="university">Not provided</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Dream Course</span>
+                    <strong id="course">Not provided</strong>
+                </div>
+
+            </div>
+
+            <div class="notice-box">
+                <strong>Important Notice</strong>
+
+                <p>
+                    Your information will be used to personalise
+                    your MGM learning experience. Please ensure
+                    that everything is correct.
+                </p>
+            </div>
+
+            <div class="review-buttons">
+
+                <button
+                    type="button"
+                    class="back-button"
+                    onclick="goBack()">
+
+                    ← EDIT DETAILS
+
+                </button>
+
+                <button
+                    type="button"
+                    class="continue-button"
+                    onclick="continueToRegistration()">
+
+                    CONTINUE TO REGISTRATION →
+
+                </button>
+
+            </div>
+
+            <p class="footer-text">
+                MASSIVE GREAT MINDS TUTORIAL
+                <br>
+                PASS JAMB IN ONE SITTING
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/review.js"></script>
+
+</body>
+</html>
