@@ -1,0 +1,220 @@
+.review-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.review-card {
+    width: 100%;
+    max-width: 570px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #e6ecf4;
+    box-shadow: 0 12px 40px rgba(16, 43, 80, 0.08);
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.brand-small {
+    font-family: 'Merriweather', serif;
+    font-size: 24px;
+    font-weight: 900;
+    color: #1756a5;
+    letter-spacing: 2px;
+}
+
+.step-label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #68778b;
+    text-align: right;
+}
+
+.progress-track {
+    width: 100%;
+    height: 6px;
+    background: #e9edf3;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.progress-complete {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #1756a5, #c6a24a);
+}
+
+.review-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #eaf2fc;
+    color: #1756a5;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.review-heading h1 {
+    font-family: 'Merriweather', serif;
+    font-size: 23px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    color: #102b50;
+}
+
+.review-heading p {
+    color: #68778b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.details-section {
+    border: 1px solid #e5ebf3;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.details-section h2 {
+    font-size: 12px;
+    letter-spacing: 1.2px;
+    color: #1756a5;
+    margin-bottom: 15px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row span {
+    color: #68778b;
+    font-size: 13px;
+}
+
+.detail-row strong {
+    color: #102b50;
+    font-size: 13px;
+    text-align: right;
+    max-width: 55%;
+    overflow-wrap: anywhere;
+}
+
+.notice-box {
+    margin-top: 20px;
+    padding: 16px;
+    background: #f2f6fc;
+    border-left: 4px solid #c6a24a;
+    border-radius: 8px;
+}
+
+.notice-box strong {
+    display: block;
+    color: #102b50;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.notice-box p {
+    color: #68778b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.review-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.back-button,
+.continue-button {
+    padding: 16px 12px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    cursor: pointer;
+}
+
+.back-button {
+    flex: 0.8;
+    border: 1px solid #d9e1ed;
+    background: white;
+    color: #1756a5;
+}
+
+.continue-button {
+    flex: 1.5;
+    border: none;
+    background: #1756a5;
+    color: white;
+}
+
+.back-button:active,
+.continue-button:active {
+    transform: scale(.98);
+}
+
+.continue-button:hover {
+    background: #102b50;
+}
+
+.footer-text {
+    text-align: center;
+    color: #8995a5;
+    font-size: 10px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+    margin-top: 25px;
+    font-weight: 700;
+}
+
+@media (max-width: 430px) {
+
+    .review-card {
+        padding: 22px 17px;
+    }
+
+    .review-buttons {
+        flex-direction: column;
+    }
+
+    .back-button,
+    .continue-button {
+        width: 100%;
+        padding: 16px;
+    }
+
+    .review-heading h1 {
+        font-size: 20px;
+    }
+
+}
