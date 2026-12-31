@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap');
+
+:root {
+--blue: #1756A5;
+--navy: #102B50;
+--gold: #C6A24A;
+--background: #EDF3FA;
+--white: #FFFFFF;
+--text: #68778B;
+--border: #DCE5EF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 25px 16px;
+background:
+radial-gradient(circle at top left, #DCE9F8, transparent 40%),
+linear-gradient(135deg, #EDF3FA, #E5EDF7);
+font-family: 'Lato', sans-serif;
+color: var(--navy);
+}
+
+main {
+width: 100%;
+max-width: 450px !important;
+margin: 0 auto !important;
+padding: 42px 32px !important;
+background: var(--white);
+border: 1px solid rgba(220, 229, 239, 0.9);
+border-radius: 20px;
+box-shadow: 0 18px 55px rgba(16, 43, 80, 0.10);
+position: relative;
+overflow: hidden;
+}
+
+main::before {
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 6px;
+background: linear-gradient(90deg, var(--navy), var(--blue), var(--gold));
+}
+
+main::after {
+content: "MGM";
+display: block;
+font-family: 'Merriweather', serif;
+font-size: 13px;
+font-weight: 900;
+letter-spacing: 5px;
+color: var(--gold);
+margin-bottom: 24px;
+}
+
+h1 {
+font-family: 'Merriweather', serif;
+font-size: 27px;
+font-weight: 900;
+color: var(--navy);
+margin-bottom: 10px;
+}
+
+main > p:first-of-type {
+font-size: 14px;
+line-height: 1.7;
+color: var(--text);
+margin-bottom: 30px;
+}
+
+form {
+display: flex;
+flex-direction: column;
+}
+
+label {
+font-size: 13px;
+font-weight: 800;
+color: var(--navy);
+margin-bottom: 8px;
+margin-top: 17px;
+}
+
+input {
+width: 100%;
+padding: 15px 14px !important;
+margin: 0 !important;
+border: 1px solid var(--border);
+border-radius: 9px;
+background: #F8FAFD;
+color: var(--navy);
+font-family: 'Lato', sans-serif;
+font-size: 14px;
+outline: none;
+transition: 0.25s ease;
+}
+
+input:focus {
+background: var(--white);
+border-color: var(--blue);
+box-shadow: 0 0 0 4px rgba(23, 86, 165, 0.09);
+}
+
+button {
+width: 100%;
+margin-top: 28px;
+padding: 16px;
+border: none;
+border-radius: 9px;
+background: linear-gradient(110deg, var(--navy), var(--blue));
+color: var(--white);
+font-family: 'Lato', sans-serif;
+font-size: 13px;
+font-weight: 800;
+letter-spacing: 1.5px;
+cursor: pointer;
+transition: 0.25s ease;
+}
+
+button:hover {
+transform: translateY(-2px);
+box-shadow: 0 9px 22px rgba(23, 86, 165, 0.22);
+}
+
+button:disabled {
+opacity: 0.65;
+cursor: not-allowed;
+transform: none;
+}
+
+main > p {
+font-size: 13px;
+color: var(--text);
+line-height: 1.7;
+margin-top: 20px;
+text-align: center;
+}
+
+a {
+color: var(--blue);
+font-weight: 800;
+text-decoration: none;
+transition: 0.2s;
+}
+
+a:hover {
+color: var(--gold);
+text-decoration: underline;
+}
+
+#forgotPassword {
+font-size: 13px;
+}
+
+@media (max-width: 480px) {
+body {
+padding: 18px 14px;
+}
+
+main {
+    padding: 34px 23px !important;
+    border-radius: 16px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+}
