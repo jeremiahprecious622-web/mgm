@@ -1,0 +1,340 @@
+/* ===================================
+   MGM REGISTRATION DESIGN
+=================================== */
+
+.registration-container {
+    min-height: 100vh;
+    padding: 25px 15px 45px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: #EDF3FA;
+}
+
+.registration-card {
+    width: 100%;
+    max-width: 600px;
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(16,43,80,0.08);
+    border: 1px solid #E6ECF4;
+}
+
+/* HEADER */
+
+.registration-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.registration-brand {
+    font-family: 'Merriweather', serif;
+    font-size: 43px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    color: #1756A5;
+}
+
+.registration-tagline {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #102B50;
+    margin-top: 7px;
+}
+
+.registration-label {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 23px;
+    border-radius: 30px;
+    background: #EDF3FA;
+    color: #1756A5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.registration-header h2 {
+    font-family: 'Merriweather', serif;
+    font-size: 27px;
+    margin-top: 35px;
+    margin-bottom: 10px;
+    color: #102B50;
+}
+
+.registration-header p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #68778B;
+}
+
+/* PROGRESS */
+
+.registration-progress {
+    width: 100%;
+    height: 7px;
+    background: #E9EDF3;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+.registration-progress span {
+    display: block;
+    width: 85%;
+    height: 100%;
+    background: linear-gradient(90deg,#1756A5,#C6A24A);
+    border-radius: 20px;
+}
+
+/* FORM SECTIONS */
+
+.form-section {
+    margin-bottom: 35px;
+}
+
+.section-number {
+    display: block;
+    font-size: 15px;
+    color: #1756A5;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.form-section h2 {
+    font-family: 'Merriweather', serif;
+    font-size: 23px;
+    color: #102B50;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    font-size: 14px;
+    color: #68778B;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+/* INPUTS */
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 800;
+    color: #102B50;
+    margin-bottom: 10px;
+}
+
+.form-input {
+    display: block;
+    width: 100%;
+    min-height: 55px;
+    padding: 15px;
+    border: 1px solid #DCE5EF;
+    border-radius: 11px;
+    background: #F8FAFD;
+    color: #102B50;
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.form-input:focus {
+    border-color: #1756A5;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(23,86,165,0.08);
+}
+
+.form-input::placeholder {
+    color: #98A4B4;
+}
+
+/* PASSWORD */
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper .form-input {
+    padding-right: 75px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #1756A5;
+    font-weight: 800;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.password-strength {
+    height: 6px;
+    width: 100%;
+    background: #E9EDF3;
+    border-radius: 20px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+#strengthBar {
+    width: 0%;
+    height: 100%;
+    transition: 0.3s;
+}
+
+#passwordMessage,
+#passwordMatch {
+    display: block;
+    font-size: 12px;
+    margin-top: 9px;
+    color: #68778B;
+}
+
+/* TERMS */
+
+.terms-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin: 25px 0;
+}
+
+.terms-container input {
+    width: 18px;
+    height: 18px;
+    margin-top: 3px;
+    accent-color: #1756A5;
+}
+
+.terms-container label {
+    font-size: 13px;
+    color: #68778B;
+    line-height: 1.7;
+}
+
+/* BUTTON */
+
+.register-button {
+    display: block;
+    width: 100%;
+    min-height: 58px;
+    padding: 17px;
+    border: none;
+    border-radius: 11px;
+    background: #1756A5;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.register-button:hover {
+    background: #102B50;
+}
+
+.register-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* LOGIN */
+
+.registration-login {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #68778B;
+}
+
+.registration-login a {
+    color: #1756A5;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+.registration-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #8793A3;
+    font-size: 11px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media(max-width:480px) {
+
+    .registration-container {
+        padding: 12px 10px 30px;
+    }
+
+    .registration-card {
+        padding: 25px 17px;
+        border-radius: 15px;
+    }
+
+    .registration-brand {
+        font-size: 38px;
+    }
+
+    .registration-header h2 {
+        font-size: 24px;
+        margin-top: 27px;
+    }
+
+    .form-section h2 {
+        font-size: 21px;
+    }
+
+    .form-input {
+        min-height: 53px;
+        font-size: 14px;
+    }
+
+}
+
+/* READ-ONLY ACADEMIC INFORMATION */
+
+.form-input[readonly] {
+    background: #F0F4F9;
+    color: #102B50;
+    border-color: #DCE5EF;
+    cursor: default;
+    font-weight: 600;
+}
+
+.form-input[readonly]:focus {
+    box-shadow: none;
+    border-color: #DCE5EF;
+}
+
+.edit-academic-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 5px;
+    border: 1px solid #1756A5;
+    border-radius: 9px;
+    background: #FFFFFF;
+    color: #1756A5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
